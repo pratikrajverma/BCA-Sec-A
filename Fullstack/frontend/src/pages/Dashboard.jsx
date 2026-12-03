@@ -2,6 +2,8 @@ import React, { useEffect, useState } from "react";
 import axios from "axios";
 import { useNavigate } from "react-router-dom";
 
+
+import { BackendBaseUrl } from "../api";
 const Dashboard = () => {
 
     const navigate = useNavigate();
@@ -31,7 +33,7 @@ const Dashboard = () => {
             const token = localStorage.getItem("token");
 
             const response = await axios.get(
-                "http://localhost:3000/dashboard",
+                `${BackendBaseUrl}/dashboard`,
                 {
                     headers: {
                         Authorization: `Bearer ${token}`

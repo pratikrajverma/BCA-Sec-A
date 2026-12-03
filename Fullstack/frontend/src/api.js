@@ -1,0 +1,1 @@
+export const BackendBaseUrl = 'https://bca-sec-a-backend.onrender.com'

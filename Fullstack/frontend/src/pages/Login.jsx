@@ -2,6 +2,8 @@ import React, { useState } from "react";
 import axios from "axios";
 import { useNavigate, Link } from "react-router-dom";
 
+import { BackendBaseUrl } from "../api";
+
 const Login = () => {
 
   const navigate = useNavigate();
@@ -25,7 +27,7 @@ const Login = () => {
     try {
 
       const response = await axios.post(
-        "http://localhost:3000/login",
+        `${BackendBaseUrl}/login`,
         formData
       );
 
